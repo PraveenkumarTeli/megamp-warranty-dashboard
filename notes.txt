@@ -1,0 +1,26 @@
+NOTES - Battery Warranty Claims Dashboard
+
+WHAT I BUILT
+- index.html: single file, no libraries, opens directly in a browser. 15 made-up claims,
+  summary cards (total + each status), search by claim number or serial, status filter,
+  and buttons that move a claim to its next stage (cards and table update at once).
+- Flow: New -> Inspection -> Approved or Rejected. Inspection has two buttons because it has two outcomes.
+  Approved/Rejected are final.
+- proposal.pdf: one-page backend proposal (MySQL on AWS (Amazon RDS), tables, roles, diagram).
+
+WHAT I WOULD ADD WITH MORE TIME
+- Save changes (needs the backend from the proposal; right now a refresh resets the data).
+- A confirmation step and a required reason when rejecting a claim.
+- Claim detail panel with history of every status change (who and when) and notes.
+- Sorting by column, pagination, date-range filter, CSV export.
+- Add / edit claims form with validation.
+- Login and role-based buttons (viewer / agent / approver).
+- Automated tests for the status transition rules; better keyboard and screen-reader support.
+
+
+AI TOOLS USED
+- Claude (Anthropic): used to generate the first version of index.html, the
+  backend proposal and these notes, and to switch the proposal from
+  Azure/PostgreSQL to AWS/MySQL.
+- I tested the dashboard in my browser, read through the code, and I can
+  explain and change it.
